@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Website</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script src="https://unpkg.com/react@18/umd/react.development.js" crossorigin></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js" crossorigin></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+</head>
+<body id="root" class="bg-gradient-to-tr from-slate-900 via-indigo-950 to-purple-900 min-h-screen text-white antialiased">
+    
+    <header class="header bg-black/40 border border-white/10 backdrop-blur-xl">
+        <a href="#" class="logo"><span class="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-fuchsia-400">Sri Ram</span></a>
+        <ul class="nav-links">
+            <li>
+                <a href="#contact" class="hover:text-cyan-400 transition-colors">Contact</a>
+            </li>
+            <li>
+                <a href="#about" class="hover:text-cyan-400 transition-colors">About</a>
+            </li>
+            <li>
+                <a href="#skills" class="hover:text-cyan-400 transition-colors">Skills</a>
+            </li>
+            <li>
+                <a href="#education" class="hover:text-cyan-400 transition-colors">Education</a>
+            </li>
+        </ul>
+        <i class="fa-solid fa-bars"></i>
+        <a href="https://github.com/StarHawk23" target="_blank" class="hidden md:block bg-gradient-to-r from-cyan-500 to-fuchsia-500 hover:from-fuchsia-500 hover:to-cyan-500 text-white px-6 py-2.5 rounded-full font-medium text-sm transition-all duration-300 hover:scale-105 active:scale-95 shadow-lg shadow-cyan-500/20 whitespace-nowrap text-decoration-none">
+            Visit Github
+        </a>
+    </header>
+
+    <section id="about" class="about">
+        <div class="about-container">
+            <div class="relative group">
+                <div class="absolute -inset-1 bg-gradient-to-r from-cyan-500 to-fuchsia-500 rounded-full blur opacity-40 group-hover:opacity-75 transition duration-500"></div>
+                <img src="img.png" alt="Sri Ram Profile" class="relative w-[80vw] md:w-[25vw] min-w-[250px] rounded-full object-cover">
+            </div>
+            
+            <div class="info-box">
+                <div class="text">
+                    <h3 class="text-3xl font-medium text-gray-300">Hi, I am</h3>
+                    <h1 class="text-6xl font-bold my-1 tracking-tight text-white drop-shadow-md">Sri Ram</h1>
+                    <span class="bg-gradient-to-r from-cyan-400 to-fuchsia-400 bg-clip-text text-transparent font-semibold">Full Stack Developer</span>
+                </div>
+                
+                <div class="flex gap-4 mt-4 justify-center">
+                    <a href="assets/MY RESUME.pdf" download="MY RESUME.pdf" class="cursor-pointer border-2 border-white bg-white text-black rounded-full px-6 py-2.5 font-medium transition-all duration-200 hover:bg-transparent hover:text-white shadow-md hover:shadow-xl active:scale-95 flex items-center gap-2 text-decoration-none">
+                        <i class="fa-solid fa-download"></i> Download Resume
+                    </a>
+                    
+                    <a href="#contact" class="cursor-pointer border-2 border-white/20 hover:border-white rounded-full px-6 py-2.5 font-medium transition-all duration-200 hover:bg-white/10 text-white shadow-md hover:shadow-xl active:scale-95">
+                        Contact
+                    </a>
+                </div>
+                
+                <div class="flex gap-6 text-3xl mt-4 text-gray-400 justify-center items-center">
+                    <a href="https://www.linkedin.com/in/sriram-sayyapureddy-5665002a5/?skipRedirect=true" target="_blank"class="text-gray-400 hover:text-cyan-400 transition-colors duration-200 decoration-none">
+                    <i class="fa-brands fa-linkedin cursor-pointer transition-all duration-200 hover:scale-110 hover:text-cyan-400"></i>
+                    </a>
+                    
+                    <a href="https://github.com/StarHawk23" target="_blank" class="text-gray-400 hover:text-fuchsia-400 transition-colors duration-200 decoration-none">
+                        <i class="fa-brands fa-github cursor-pointer transition-all duration-200 hover:scale-110"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="skills">
+        <h2 class="section-title text-white drop-shadow-sm">Skills</h2>
+
+        <div class="skills-info">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 w-full max-w-4xl">
+
+                <div class="border border-white/10 bg-white/[0.03] backdrop-blur-md rounded-[2rem] p-8 flex flex-col items-baseline cursor-pointer transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl hover:shadow-cyan-500/10 hover:border-cyan-500/40 group">
+                    <i class="fa-brands fa-python text-3xl text-gray-300 mb-4 group-hover:text-cyan-400 transition-colors"></i>
+                    <span class="text-xl font-semibold bg-gradient-to-r from-cyan-400 to-fuchsia-400 bg-clip-text text-transparent">Python Programming</span>
+                    <p class="text-gray-400 mt-2 text-sm leading-relaxed">Developed multiple projects using Python, including automation and web applications.</p>
+                </div>
+
+                <div class="border border-white/10 bg-white/[0.03] backdrop-blur-md rounded-[2rem] p-8 flex flex-col items-baseline cursor-pointer transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl hover:shadow-fuchsia-500/10 hover:border-fuchsia-500/40 group">
+                    <i class="fa-brands fa-java text-3xl text-gray-300 mb-4 group-hover:text-fuchsia-400 transition-colors"></i>
+                    <span class="text-xl font-semibold bg-gradient-to-r from-cyan-400 to-fuchsia-400 bg-clip-text text-transparent">Java</span>
+                    <p class="text-gray-400 mt-2 text-sm leading-relaxed">Strong understanding of object-oriented programming, data structures, and algorithms.</p>
+                </div>
+
+                <div class="border border-white/10 bg-white/[0.03] backdrop-blur-md rounded-[2rem] p-8 flex flex-col items-baseline cursor-pointer transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl hover:shadow-cyan-500/10 hover:border-cyan-500/40 group">
+                    <i class="fa-brands fa-node-js text-3xl text-gray-300 mb-4 group-hover:text-cyan-400 transition-colors"></i>
+                    <span class="text-xl font-semibold bg-gradient-to-r from-cyan-400 to-fuchsia-400 bg-clip-text text-transparent">Node.js</span>
+                    <p class="text-gray-400 mt-2 text-sm leading-relaxed">Built RESTful APIs and backend applications using Node.js and Express.js.</p>
+                </div>
+
+                <div class="border border-white/10 bg-white/[0.03] backdrop-blur-md rounded-[2rem] p-8 flex flex-col items-baseline cursor-pointer transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl hover:shadow-fuchsia-500/10 hover:border-fuchsia-500/40 group">
+                    <i class="fa-brands fa-react text-3xl text-gray-300 mb-4 group-hover:text-fuchsia-400 transition-colors"></i>
+                    <span class="text-xl font-semibold bg-gradient-to-r from-cyan-400 to-fuchsia-400 bg-clip-text text-transparent">React</span>
+                    <p class="text-gray-400 mt-2 text-sm leading-relaxed">Developed responsive user interfaces and single-page applications using React.</p>
+                </div>
+
+                <div class="border border-white/10 bg-white/[0.03] backdrop-blur-md rounded-[2rem] p-8 flex flex-col items-baseline cursor-pointer transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl hover:shadow-cyan-500/10 hover:border-cyan-500/40 group">
+                    <i class="fa-solid fa-brain text-3xl text-gray-300 mb-4 group-hover:text-cyan-400 transition-colors"></i>
+                    <span class="text-xl font-semibold bg-gradient-to-r from-cyan-400 to-fuchsia-400 bg-clip-text text-transparent">Machine Learning</span>
+                    <p class="text-gray-400 mt-2 text-sm leading-relaxed">Worked on ML projects using Python libraries such as NumPy, Pandas, and Scikit-learn.</p>
+                </div>
+
+            </div>
+            <img src="img.png" alt="Skills Graphic">
+        </div>
+    </section>
+    
+    <section id="education" class="education">
+        <h2 class="section-title text-white">Education</h2>
+
+        <div class="education-info">
+            <div class="education-card">
+                <h3>Anil Neerukonda Institute of Technology and Sciences (ANITS) (2022-2026)</h3>
+                <h4>Information Technology</h4>
+                <p>Bachelor of Technology (B.Tech)</p>
+                <p><strong>CGPA:</strong>7.5/10</p>
+            </div>
+
+            <div class="education-card">
+                <h3>Ascent Junior College (2019-2021)</h3>
+                <h4>MPC</h4>
+                <p>Intermediate</p>
+                <p><strong>Percentage:</strong>80%</p>
+            </div>
+
+            <div class="education-card">
+                <h3>Pollocks School (2018-2019)</h3>
+                <p>10th Class-SSC</p>
+                <p><strong>CGPA:</strong> 8.6/10</p>
+            </div>
+        </div>
+    </section>
+    
+    <section class="contact" id="contact">
+        <div class="input-box">
+            <h2 class="section-title text-white">Contact Me</h2>
+            <div class="input">
+                <input type="text" placeholder="hariharansriramsayyapureddy@gmail.com">
+                <i class="fa-solid fa-envelope"></i>
+            </div>
+            <div class="btn">Submit</div>
+        </div>
+    </section>
+    
+    <footer>
+        <ul>
+            <li>
+                <a href="#contact">Contact</a>
+            </li>
+            <li>
+                <a href="#about">About</a>
+            </li>
+            <li>
+                <a href="#skills">Skills</a>
+            </li>
+            <li>
+                <a href="#education">Education</a>
+            </li>
+        </ul>
+
+        <p class="copyright">@ All rights are reserved | Sri Ram</p>
+    </footer>
+
+    <script type="text/babel" src="script.js"></script>
+</body>
+</html>
